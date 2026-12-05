@@ -1,0 +1,6 @@
+{
+  "name": "Timber & Sprout",
+  "description": "A 20-level forest planting and defense game where you race against automated choppers, clear hazards, and unleash Green Superhero rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
